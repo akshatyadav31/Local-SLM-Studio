@@ -4,13 +4,13 @@ An Offline Last-Mile AI Performance Benchmarking Lab.
 
 This application is a system-level engineering tool built to simultaneously benchmark, evaluate, and profile Local Small Language Models (SLMs) such as Microsoft's Phi-3 Mini, Mistral-7B, and Meta's LLaMA 3. 
 
+
 ## 📸 Application Preview
 
 <p align="center">
-  <img src="./assets/dashboard.png" width="48%" />
-  <img src="./assets/benchmark.png" width="48%" />
+  <img src="./slm-studio-dashboard.png" width="48%" />
+  <img src="./slm-studio-benchmark.png" width="48%" />
 </p>
-
 
 ### Why Local SLMs?
 This project demonstrates solving real-world constraints across three axes:
